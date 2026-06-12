@@ -1,0 +1,184 @@
+{
+	"info": {
+		"_postman_id": "b3e0c7a3-4a1e-436f-b27b-05b0b2e8a713",
+		"name": "Frequência Escolar API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Alunos",
+			"item": [
+				{
+					"name": "Cadastrar Aluno (POST)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nome\": \"João Emanuel\",\n    \"turma\": \"3A\",\n    \"fotoEmbedding\": \"foto_joao_123\",\n    \"ativo\": true\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/alunos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "alunos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Listar Alunos (GET)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/alunos",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "alunos"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Buscar Aluno por ID (GET)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/alunos/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "alunos", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Atualizar Aluno (PUT)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nome\": \"João Emanuel Atualizado\",\n    \"turma\": \"3B\",\n    \"fotoEmbedding\": \"foto_joao_456\",\n    \"ativo\": true\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/alunos/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "alunos", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Deletar Aluno (DELETE)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/alunos/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "alunos", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Catraca e Reconhecimento",
+			"item": [
+				{
+					"name": "Simular Reconhecimento (POST)",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/reconhecimento/simular?frame=1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "reconhecimento", "simular"],
+							"query": [
+								{
+									"key": "frame",
+									"value": "1",
+									"description": "ID do aluno para simular a câmera"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Status da Catraca (GET)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/catraca/status",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "catraca", "status"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Frequências",
+			"item": [
+				{
+					"name": "Listar Frequências (GET)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/frequencias",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "frequencias"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Buscar Frequência por ID (GET)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/frequencias/1",
+							"protocol": "http",
+							"host": ["localhost"],
+							"port": "8080",
+							"path": ["api", "frequencias", "1"]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
